@@ -1,65 +1,25 @@
 # Requirement Specification
 
-AIU Parcel Management System — functional and non-functional requirements. Each requirement is tracked as a GitHub Issue (linked below).
+AIU Parcel Management System — the 5 functional and 3 non-functional requirements from the project document. Each is tracked as a GitHub Issue (linked).
 
-## 1. Functional Requirements (FRs)
+## 3.1 Functional Requirements (FRs)
 
-### FR-01: Staff secure authentication & login
-*Issue:* [#1](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/1) &nbsp;|&nbsp; *Source:* Staff, Security &nbsp;|&nbsp; *Priority:* **Must** &nbsp;|&nbsp; *Status:* Approved
+| Req ID | Requirement Description | Priority | Issue |
+|--------|------------------------|----------|-------|
+| FR-01 | The system shall allow parcel room staff to securely log in via a dedicated portal. | Must Have | [#19](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/19) |
+| FR-02 | The system shall enable staff to log incoming parcels by scanning or inputting the courier tracking number. | Should Have | [#20](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/20) |
+| FR-03 | The system shall automatically send a pickup notification to the student's registered AIU email or phone number. | Must Have | [#21](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/21) |
+| FR-04 | The system shall allow staff to update the parcel status from "Stored" to "Collected" upon verifying the student's ID. | — | [#22](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/22) |
+| FR-05 | The system shall maintain an encrypted, searchable digital archive of all collected parcels. | — | [#23](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/23) |
 
-### FR-02: Log incoming parcel record
-*Issue:* [#2](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/2) &nbsp;|&nbsp; *Source:* Parcel Room Staff &nbsp;|&nbsp; *Priority:* **Must** &nbsp;|&nbsp; *Status:* Approved
+## 3.2 Non-Functional Requirements (NFRs)
 
-### FR-03: Barcode / QR rapid parcel entry
-*Issue:* [#3](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/3) &nbsp;|&nbsp; *Source:* Parcel Room Staff &nbsp;|&nbsp; *Priority:* **Should** &nbsp;|&nbsp; *Status:* Proposed
+| Req ID | Requirement Description | Priority | Issue |
+|--------|------------------------|----------|-------|
+| NFR-01 | The system shall mask or encrypt student contact details from the main dashboard to ensure data privacy (Security). | Must Have | [#24](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/24) |
+| NFR-02 | The system must be capable of processing and sending bulk automated notifications during peak delivery hours without lagging (Performance). | — | [#25](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/25) |
+| NFR-03 | The user interface for the administrative dashboard must be highly intuitive, requiring less than 30 minutes of training for new staff (Usability). | Could Have | [#26](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/26) |
 
-### FR-04: Automated email notification on arrival
-*Issue:* [#4](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/4) &nbsp;|&nbsp; *Source:* Students &nbsp;|&nbsp; *Priority:* **Must** &nbsp;|&nbsp; *Status:* Approved
+## 3.3 Traceability
 
-### FR-05: Opt-in SMS notification
-*Issue:* [#5](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/5) &nbsp;|&nbsp; *Source:* Students &nbsp;|&nbsp; *Priority:* **Could** &nbsp;|&nbsp; *Status:* Proposed
-
-### FR-06: Parcel status lifecycle tracking
-*Issue:* [#6](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/6) &nbsp;|&nbsp; *Source:* Staff, Security &nbsp;|&nbsp; *Priority:* **Must** &nbsp;|&nbsp; *Status:* Approved
-
-### FR-07: Record parcel collection with recipient verification
-*Issue:* [#7](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/7) &nbsp;|&nbsp; *Source:* Security &nbsp;|&nbsp; *Priority:* **Must** &nbsp;|&nbsp; *Status:* Approved
-
-### FR-08: Search & filter parcel inventory dashboard
-*Issue:* [#8](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/8) &nbsp;|&nbsp; *Source:* Parcel Room Staff &nbsp;|&nbsp; *Priority:* **Should** &nbsp;|&nbsp; *Status:* Proposed
-
-### FR-09: Informed-consent capture for opt-in PII
-*Issue:* [#9](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/9) &nbsp;|&nbsp; *Source:* Students, Ethics &nbsp;|&nbsp; *Priority:* **Must** &nbsp;|&nbsp; *Status:* Approved
-
-### FR-10: Secure student parcel-status lookup
-*Issue:* [#10](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/10) &nbsp;|&nbsp; *Source:* Students &nbsp;|&nbsp; *Priority:* **Should** &nbsp;|&nbsp; *Status:* Proposed
-
-## 2. Non-Functional Requirements (NFRs)
-
-### NFR-01: Security: encrypt PII in transit and at rest
-*Issue:* [#11](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/11) &nbsp;|&nbsp; *Source:* University Security &nbsp;|&nbsp; *Priority:* **Must** &nbsp;|&nbsp; *Status:* Approved
-
-### NFR-02: Privacy: no public PII exposure & role-based access
-*Issue:* [#12](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/12) &nbsp;|&nbsp; *Source:* Students, Ethics &nbsp;|&nbsp; *Priority:* **Must** &nbsp;|&nbsp; *Status:* Approved
-
-### NFR-03: Performance: fast logging and dashboard load
-*Issue:* [#13](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/13) &nbsp;|&nbsp; *Source:* Parcel Room Staff &nbsp;|&nbsp; *Priority:* **Should** &nbsp;|&nbsp; *Status:* Proposed
-
-### NFR-04: Usability: low staff training overhead
-*Issue:* [#14](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/14) &nbsp;|&nbsp; *Source:* Parcel Room Staff &nbsp;|&nbsp; *Priority:* **Should** &nbsp;|&nbsp; *Status:* Proposed
-
-### NFR-05: Reliability & availability during operating hours
-*Issue:* [#15](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/15) &nbsp;|&nbsp; *Source:* All stakeholders &nbsp;|&nbsp; *Priority:* **Should** &nbsp;|&nbsp; *Status:* Proposed
-
-### NFR-06: Scalability for peak parcel volume
-*Issue:* [#16](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/16) &nbsp;|&nbsp; *Source:* Parcel Room Staff &nbsp;|&nbsp; *Priority:* **Could** &nbsp;|&nbsp; *Status:* Proposed
-
-### NFR-07: Auditability: chain-of-custody log
-*Issue:* [#17](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/17) &nbsp;|&nbsp; *Source:* University Security &nbsp;|&nbsp; *Priority:* **Should** &nbsp;|&nbsp; *Status:* Proposed
-
-### NFR-08: Compliance with data-protection & consent principles
-*Issue:* [#18](https://github.com/IbnuJabir/aiu-parcel-management-system/issues/18) &nbsp;|&nbsp; *Source:* Ethics / Compliance &nbsp;|&nbsp; *Priority:* **Must** &nbsp;|&nbsp; *Status:* Approved
-
-## 3. Traceability
-
-See [RTM.md](./RTM.md) for the full Requirements Traceability Matrix and MoSCoW summary.
+See [RTM.md](./RTM.md) for the full Requirements Traceability Matrix and MoSCoW prioritization.
